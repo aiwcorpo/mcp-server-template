@@ -24,7 +24,7 @@ import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
 /**
- * Contracts 8.0.0 at the server: it serves tools only (resources, prompts, completion and logging are not declared and are answered
+ * Contracts 8.0.0 and later at the server: it serves tools only (resources, prompts, completion and logging are not declared and are answered
  * with -32601), and the principal of a call (human, agent, delegated) is decided against the client lists of the policy data and
  * shows in the audit event.
  */

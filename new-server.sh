@@ -169,7 +169,7 @@ The record domain, the adapter and the policies are placeholders: replace them w
 ## Tools only
 
 The server serves tools: resources, prompts, completion and logging are not declared and are answered with -32601, and a specification bean for
-one of them stops the server at startup. The manifest says \`contractsVersion: "8.0.0"\`. Agents are let in only from the clients the administrator
+one of them stops the server at startup. The manifest says \`contractsVersion: "9.0.0"\`. Agents are let in only from the clients the administrator
 lists in \`allowedAgentClients\`; a policy can read \`context.principalType\` (\`user\`, \`agent\`, \`delegated\`) and forbid them.
 
 ## Run locally

@@ -43,10 +43,10 @@ Details for each step: [CONTRIBUTING.md](CONTRIBUTING.md). Platform guides: [Qui
 
 ## Tools only
 
-A server built on `mcp-platform-starter` 5.0.0 serves tools. It does not declare resources, prompts, completions or logging, and answers
+A server built on `mcp-platform-starter` 5.1.0 serves tools. It does not declare resources, prompts, completions or logging, and answers
 `resources/*`, `prompts/*`, `completion/*` and `logging/*` with -32601; a `Sync*Specification` bean (also in a list), a listed resource or
 prompt, or `spring.ai.mcp.server.capabilities.resource`, `.prompt` or `.completion` set to `true` stops the server at startup. The manifest
-says `contractsVersion: "8.0.0"`, which is what makes the gateway send `resource`, `pty`, `act` and `allowedAgentClients` to the server.
+says `contractsVersion: "9.0.0"`, which is what makes the gateway send `resource`, `pty`, `act` and `allowedAgentClients` to the server.
 An agent is let in only from a client the administrator lists in `allowedAgentClients`; Cedar policies see `context.principalType`
 (`user`, `agent`, `delegated`) and can forbid agents.
 
